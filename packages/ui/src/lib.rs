@@ -1,0 +1,12 @@
+use dioxus::prelude::*;
+
+mod hero;
+pub use hero::Hero;
+
+mod navbar;
+pub use navbar::Navbar;
+
+mod echo;
+pub use echo::Echo;
+
+pub const TAILWIND_CSS: Asset = asset!("../assets/styling/tailwind.css");

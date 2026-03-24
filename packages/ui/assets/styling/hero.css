@@ -1,0 +1,17 @@
+.hero-container {
+    @apply flex flex-col items-center justify-center min-h-[80vh] px-4 py-12 bg-slate-950 text-slate-50;
+}
+
+.hero-logo {
+    @apply w-48 md:w-64 h-auto mb-12 drop-shadow-[0_0_15px_rgba(255,255,255,0.1)] animate-pulse;
+}
+
+.link-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-5xl;
+}
+
+.link-card {
+    @apply flex items-center justify-center p-4 bg-slate-900 border border-slate-800 
+           rounded-2xl transition-all duration-300 text-lg font-medium text-slate-300
+           hover:bg-slate-800 hover:border-slate-600 hover:-translate-y-1 hover:text-white hover:shadow-xl;
+}
