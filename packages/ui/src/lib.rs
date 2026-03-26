@@ -9,4 +9,4 @@ pub use navbar::Navbar;
 mod echo;
 pub use echo::Echo;
 
-pub const TAILWIND_CSS: Asset = asset!("../assets/styling/tailwind.css");
+pub const TAILWIND_CSS: Asset = asset!("../assets/styling/output_tailwind.css");

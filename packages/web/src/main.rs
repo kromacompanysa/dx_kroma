@@ -42,11 +42,7 @@ fn App() -> Element {
 #[component]
 fn WebNavbar() -> Element {
     rsx! {
-        Navbar {
-            Link { to: Route::Home {}, "Homeeee" }
-            Link { to: Route::Blog { id: 1 }, "Blogggggg" }
-        }
-
+        Navbar {}
         Outlet::<Route> {}
     }
 }
